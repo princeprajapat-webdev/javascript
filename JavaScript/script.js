@@ -1,4 +1,4 @@
-// // 1. varibales:-
+// 1. varibales:-
 // // var variable:-
 // // this is a function scope variable
 // var x = 10;
@@ -453,28 +453,28 @@
 
 // // callback function:-
 // function hello(name) {
-//  console.log("Hello! " + name);
+//     console.log("Hello! " + name);
 // }
 // function processUser(callback) {
-//  callback("Prince");
+//     callback("Prince");
 // }
 // processUser(hello);
 
 // // recursive function:-
 // function countdown(n) {
-//  if (n === 0) {
-//  return;
-//  }
-//  console.log(n);
-//  countdown(n - 1);
+//     if (n === 0) {
+//         return;
+//     }
+//     console.log(n);
+//     countdown(n - 1);
 // }
 // countdown(5);
 
 // // higher order function:-
 // function hi() {
-//  return function() {
-//  console.log("Hi!");
-//  };
+//     return function () {
+//         console.log("Hi!");
+//     };
 // }
 // const msg = hi();
 // msg();
@@ -603,7 +603,7 @@
 // console.log(student2["age"]);
 
 
-// object properties:-
+// object properties: -
 // // adding new property:-
 // const student3 = {
 //     name: "Prince",
@@ -635,7 +635,7 @@
 // const student6 = {
 //     name: "Prince",
 //     age: 21,
-//     city: function(){
+//     city: function () {
 //         console.log("Jaipur");
 //     }
 // }
@@ -647,7 +647,7 @@
 // const student7 = {
 //     name: "Prince",
 //     age: 21,
-//     city: function(){
+//     city: function () {
 //         console.log(this.name + " live in Jaipur");
 //     }
 // }
@@ -697,7 +697,7 @@
 //     age: 21,
 //     city: "Jaipur"
 // }
-// for(let key in student12){
+// for (let key in student12) {
 //     console.log(key, student12[key]);
 // }
 
@@ -758,7 +758,7 @@
 
 // // slice():-
 // let text7 = "JavaScript";
-// console.log(text7.slice(0,4));
+// console.log(text7.slice(0, 4));
 
 // // replace():-
 // let text8 = "I like Java";
@@ -771,7 +771,7 @@
 
 // // replaceAll():-
 // let text10 = "I like Java. Java is a good language.";
-// console.log(text10.replaceAll("Java","JavaScript"));
+// console.log(text10.replaceAll("Java", "JavaScript"));
 
 // // concat():-
 // let first = "Hello";
@@ -835,12 +835,12 @@
 // console.log(nums2);
 
 // // object example:-
-// const student = {  name: "John" };
-// const newStudent = {  ...student,  age: 20 };
+// const student = { name: "John" };
+// const newStudent = { ...student, age: 20 };
 // console.log(newStudent);
 
 
-// rest operator:-
+// rest operator: -
 // // array example:-
 // const [first, ...others] = [10, 20, 30, 40];
 // console.log(first);
@@ -863,16 +863,16 @@
 
 // // 16. callback hell:-
 // setTimeout(() => {
-// console.log("Step 1");
-// setTimeout(() => {
-// console.log("Step 2");
-// setTimeout(() => {
-// console.log("Step 3");
-// setTimeout(() => {
-// console.log("Step 4");
-//  }, 1000);
-//  }, 1000);
-//  }, 1000);
+//     console.log("Step 1");
+//     setTimeout(() => {
+//         console.log("Step 2");
+//         setTimeout(() => {
+//             console.log("Step 3");
+//             setTimeout(() => {
+//                 console.log("Step 4");
+//             }, 1000);
+//         }, 1000);
+//     }, 1000);
 // }, 1000);
 
 
@@ -888,28 +888,46 @@
 // });
 // console.log(promise);
 
-// then():-
-let promise1 = new Promise((resolve, reject) => {
-    let success = true;
-    if (success) {
-        resolve("Data Loaded");
-    } else {
-        reject("Failed");
-    }
-});
-promise1.then((result) => {
-    console.log(result);
-});
+// // then():-
+// let promise1 = new Promise((resolve, reject) => {
+//     let success = true;
+//     if (success) {
+//         resolve("Data Loaded");
+//     } else {
+//         reject("Failed");
+//     }
+// });
+// promise1.then((result) => {
+//     console.log(result);
+// });
 
-// catch():-
-let promise2 = new Promise((resolve, reject) => {
-    let success = false;
-    if (success) {
-        resolve("Data Loaded");
-    } else {
-        reject("Failed");
-    }
-});
-promise2.catch((error)=>{
- console.log(error);
-});
+// // catch():-
+// let promise2 = new Promise((resolve, reject) => {
+//     let success = false;
+//     if (success) {
+//         resolve("Data Loaded");
+//     } else {
+//         reject("Failed");
+//     }
+// });
+// promise2.catch((error) => {
+//     console.log(error);
+// });
+
+
+// // promise chain:-
+// let promise3 = new Promise((resolve) => {
+//     resolve(10);
+// });
+// promise3
+//     .then((num) => {
+//         console.log(num);
+//         return num * 2;
+//     })
+//     .then((num) => {
+//         console.log(num);
+//         return num * 2;
+//     })
+//     .then((num) => {
+//         console.log(num);
+//     });
