@@ -1,4 +1,4 @@
-// 1. varibales:-
+// // 1. varibales:-
 // // var variable:-
 // // this is a function scope variable
 // var x = 10;
@@ -877,15 +877,16 @@
 
 
 
-// // 17. promise:-
-// let promise = new Promise((resolve, reject) => {
-//     let success = true;
-//     if (success) {
-//         resolve("Data Loaded");
-//     } else {
-//         reject("Failed");
-//     }
-// });
+// // 17. promise and promise chain:-
+// promise: -
+//     let promise = new Promise((resolve, reject) => {
+//         let success = true;
+//         if (success) {
+//             resolve("Data Loaded");
+//         } else {
+//             reject("Failed");
+//         }
+//     });
 // console.log(promise);
 
 // // then():-
