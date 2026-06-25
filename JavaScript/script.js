@@ -858,3 +858,58 @@
 // let age = 18;
 // let result = age >= 18 ? "Adult" : "Minor";
 // console.log(result);
+
+
+
+// // 16. callback hell:-
+// setTimeout(() => {
+// console.log("Step 1");
+// setTimeout(() => {
+// console.log("Step 2");
+// setTimeout(() => {
+// console.log("Step 3");
+// setTimeout(() => {
+// console.log("Step 4");
+//  }, 1000);
+//  }, 1000);
+//  }, 1000);
+// }, 1000);
+
+
+
+// // 17. promise:-
+// let promise = new Promise((resolve, reject) => {
+//     let success = true;
+//     if (success) {
+//         resolve("Data Loaded");
+//     } else {
+//         reject("Failed");
+//     }
+// });
+// console.log(promise);
+
+// then():-
+let promise1 = new Promise((resolve, reject) => {
+    let success = true;
+    if (success) {
+        resolve("Data Loaded");
+    } else {
+        reject("Failed");
+    }
+});
+promise1.then((result) => {
+    console.log(result);
+});
+
+// catch():-
+let promise2 = new Promise((resolve, reject) => {
+    let success = false;
+    if (success) {
+        resolve("Data Loaded");
+    } else {
+        reject("Failed");
+    }
+});
+promise2.catch((error)=>{
+ console.log(error);
+});
