@@ -1031,87 +1031,64 @@
 
 
 // // 24. BOM:-
-// // alert():-
-// function showAlert() {
-//    alert("This is an alert message box!");
+// // Location Object:-
+// function showLocationDetails() {
+//     // href:-
+//     console.log("Current URL (href): " + window.location.href);
+
+//     // hostname:-
+//     console.log("Host Name: " + window.location.hostname);
+
+//     // pathname:-
+//     console.log("Path Name: " + window.location.pathname);
+
+//     // protocol:-
+//     console.log("Protocol: " + window.location.protocol);
+
+//     // origin:-
+//     console.log("Origin: " + window.location.origin);
 // }
 
 
-// // confirm():-
-// function showConfirm() {
-//    let userChoice = confirm("Do you want to proceed?");
-//    if (userChoice) {
-//       console.log("User clicked OK");
-//    } else {
-//       console.log("User clicked Cancel");
-//    }
+// // Navigator Object:-
+// function showNavigatorDetails() {
+//     // userAgent:-
+//     console.log("User Agent: " + window.navigator.userAgent);
+
+//     // language:-
+//     console.log("Browser Language: " + window.navigator.language);
+
+//     // onLine:-
+//     console.log("Is Browser Online?: " + window.navigator.onLine);
+
+//     // platform:-
+//     console.log("Platform: " + window.navigator.platform);
 // }
 
 
-// // prompt():-
-// function showPrompt() {
-//    let favoriteColor = prompt("Enter your favorite color:", "Blue");
-//    if (favoriteColor !== null) {
-//       console.log("Your favorite color is: " + favoriteColor);
-//    }
+// // Screen Object:-
+// function showScreenDetails() {
+//     // width:-
+//     console.log("Screen Width: " + window.screen.width);
+
+//     // height:-
+//     console.log("Screen Height: " + window.screen.height);
+
+//     // availWidth:-
+//     console.log("Available Width: " + window.screen.availWidth);
+
+//     // availHeight:-
+//     console.log("Available Height: " + window.screen.availHeight);
 // }
 
 
-// // open():-
-// let newWindow;
-// function openWindow() {
-//    newWindow = window.open("https://www.google.com", "_blank", "width=500,height=500");
-// }
+// // Window Size & Scroll Properties:-
+// function showWindowDetails() {
+//     // Window Size:-
+//     console.log("Inner Width: " + window.innerWidth);
+//     console.log("Inner Height: " + window.innerHeight);
 
-
-// // close():-
-// function closeWindow() {
-//    if (newWindow) {
-//       newWindow.close();
-//    } else {
-//       alert("No window open to close or it was closed manually.");
-//    }
-// }
-
-
-// // print():-
-// function printPage() {
-//    window.print();
-// }
-
-
-// // setTimeout():-
-// let timeoutId;
-// function startTimeout() {
-//    console.log("Timeout started... Wait for 3 seconds.");
-//    timeoutId = setTimeout(() => {
-//       console.log("3 seconds are up! executing task...");
-//       alert("Executed after 3 seconds!");
-//    }, 3000);
-// }
-
-
-// // clearTimeout():-
-// function stopTimeout() {
-//    clearTimeout(timeoutId);
-//    console.log("Timeout cleared successfully.");
-// }
-
-
-// // setInterval():-
-// let intervalId;
-// let count = 0;
-// function startInterval() {
-//    console.log("Interval started...");
-//    intervalId = setInterval(() => {
-//       count++;
-//       console.log("Interval running: Count is " + count);
-//    }, 1000);
-// }
-
-
-// // clearInterval()
-// function stopInterval() {
-//    clearInterval(intervalId);
-//    console.log("Interval stopped.");
+//     // Scroll Position:-
+//     console.log("Scroll X: " + window.scrollX);
+//     console.log("Scroll Y: " + window.scrollY);
 // }
