@@ -63,7 +63,7 @@
 // // addition operator:-
 // let x1 = 4;
 // let y1 = 6;
-// let z1 = x + y;
+// let z1 = x1 + y1;
 // console.log(z1);
 
 // // substraction operator:-
@@ -408,7 +408,7 @@
 //     y3 += i5;
 //     i5++;
 // }
-// console.log(i6);
+// console.log(y3);
 
 // // checking right password:-
 // let password = "";
@@ -566,7 +566,7 @@
 
 // // find():-
 // let nums7 = [10, 20, 30, 40];
-// let result4 = nums7find(num => num > 10);
+// let result4 = nums7.find(num => num > 10);
 // console.log(result4);
 
 // // includes():-
@@ -932,3 +932,186 @@
 //     .then((num) => {
 //         console.log(num);
 //     });
+
+
+
+// // 18. async/await:-
+//       async function getUsers() {
+//             let response = await fetch("https://jsonplaceholder.typicode.com/users");
+
+//             let data = await response.json();
+//             console.log(data);
+//         }
+//         getUsers();
+
+
+
+// // 19. DOM:-
+// getElementById:-
+// // 1. getElementById:-
+// function changeText() {
+//     document.getElementById("h1").classList.toggle("activeh1");
+//     document.body.classList.toggle("activebg");
+// }
+
+// // 2. getElementById:-
+// function onbulb(){
+//     document.getElementById("bulb").src = "bulbon.gif";
+// }
+// function offbulb(){
+//     document.getElementById("bulb").src = "bulboff.gif";
+// }
+
+// // 3. getElementById:-
+// function toggle() {
+//     let hi = document.getElementById("hi");
+//     let btn = document.getElementById("btn");
+//     if (hi.style.color === "white") {
+//         hi.style.color = "rgb(5, 5, 56)";
+//         btn.innerText = "Show";
+//     } else {
+//         hi.style.color = "white";
+//         btn.innerText = "Hide";
+//     }
+// }
+
+
+
+// 20. querySelector:-
+// // 1. querySelector:-
+// console.log(document.querySelector("#title"));
+
+// // 2. querySelector:-
+// console.log(document.querySelector(".text"));
+
+// // 3. querySelector:-
+// console.log(document.querySelector("h2"));
+
+
+
+// // 21. classList:-
+// // add class:-
+// function textChange() {
+//     document.getElementById("text").classList.add("red");
+// }
+
+
+// // remove class:-
+//  function text1Change() {
+//     document.getElementById("text1").classList.remove("blue");
+// }
+
+
+
+// // 22. create and delete elements:_
+// // create element:-
+// let newBtn = document.createElement("button");
+// newBtn.innerText = "Start";
+// let newText = document.createElement("p");
+// newText.innerText = "Hello! Ready to learn JavaScript?";
+// let box = document.getElementById("container");
+// box.appendChild(newText);
+// box.appendChild(newBtn);
+
+
+// // remove element:-
+// function removeMe() {
+//     let heading = document.getElementById("removeElement");
+//     heading.remove();
+// }
+
+
+
+// // 23. Event Listeners:-
+// // addEventListener():-
+// document.getElementById("btn").addEventListener("click", function () {
+//     alert("Button Clicked!");
+// });
+
+
+
+// // 24. BOM:-
+// // alert():-
+// function showAlert() {
+//    alert("This is an alert message box!");
+// }
+
+
+// // confirm():-
+// function showConfirm() {
+//    let userChoice = confirm("Do you want to proceed?");
+//    if (userChoice) {
+//       console.log("User clicked OK");
+//    } else {
+//       console.log("User clicked Cancel");
+//    }
+// }
+
+
+// // prompt():-
+// function showPrompt() {
+//    let favoriteColor = prompt("Enter your favorite color:", "Blue");
+//    if (favoriteColor !== null) {
+//       console.log("Your favorite color is: " + favoriteColor);
+//    }
+// }
+
+
+// // open():-
+// let newWindow;
+// function openWindow() {
+//    newWindow = window.open("https://www.google.com", "_blank", "width=500,height=500");
+// }
+
+
+// // close():-
+// function closeWindow() {
+//    if (newWindow) {
+//       newWindow.close();
+//    } else {
+//       alert("No window open to close or it was closed manually.");
+//    }
+// }
+
+
+// // print():-
+// function printPage() {
+//    window.print();
+// }
+
+
+// // setTimeout():-
+// let timeoutId;
+// function startTimeout() {
+//    console.log("Timeout started... Wait for 3 seconds.");
+//    timeoutId = setTimeout(() => {
+//       console.log("3 seconds are up! executing task...");
+//       alert("Executed after 3 seconds!");
+//    }, 3000);
+// }
+
+
+// // clearTimeout():-
+// function stopTimeout() {
+//    clearTimeout(timeoutId);
+//    console.log("Timeout cleared successfully.");
+// }
+
+
+// // setInterval():-
+// let intervalId;
+// let count = 0;
+// function startInterval() {
+//    console.log("Interval started...");
+//    intervalId = setInterval(() => {
+//       count++;
+//       console.log("Interval running: Count is " + count);
+//    }, 1000);
+// }
+
+
+// // clearInterval()
+// function stopInterval() {
+//    clearInterval(intervalId);
+//    console.log("Interval stopped.");
+// }
