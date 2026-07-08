@@ -1166,3 +1166,13 @@
 //     console.log("Scroll X: " + window.scrollX);
 //     console.log("Scroll Y: " + window.scrollY);
 // }
+
+
+// // smooth scroll:-
+// function smoothScroll(id) {
+//     const scroll = document.getElementById(id).offsetTop;
+//     window.scrollTo({
+//         top: scroll,
+//         behavior: 'smooth'
+//     });
+// }
