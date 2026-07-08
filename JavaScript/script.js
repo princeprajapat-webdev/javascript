@@ -5,11 +5,13 @@
 // var x = 20;
 // console.log(x);
 
+
 // // let variable:-
 // // this is a  block scope variable
 // let y = 30;
 // y = 40;
 // console.log(y);
+
 
 // // const variable:-
 // // this is block scope variable
@@ -63,7 +65,7 @@
 // // addition operator:-
 // let x1 = 4;
 // let y1 = 6;
-// let z1 = x1 + y1;
+// let z1 = x + y;
 // console.log(z1);
 
 // // substraction operator:-
@@ -235,6 +237,7 @@
 
 
 // // 6. switch:-
+// // 1. switch:-
 // let day = 1;
 // switch (day) {
 //     case 1:
@@ -251,6 +254,7 @@
 //         console.log("Invalid Day");
 // }
 
+// // 2. switch:-
 // let num1 = 10;
 // let num2 = 5;
 // let operator = "+";
@@ -271,6 +275,7 @@
 //         console.log("Invalid Operator");
 // }
 
+// // 3. switch:-
 // const userRole = "manager";
 // const managerRole = "manager";
 // const adminRole = "admin";
@@ -285,6 +290,7 @@
 //         console.log("No user found...");
 // }
 
+// // 4. switch:-
 // let aaa = "0";
 // switch (aaa) {
 //     case 0:
@@ -297,6 +303,7 @@
 //         console.log("No value found...");
 // }
 
+// // 5. switch:-
 // const basePrice = 100;
 // const budget = 120;
 // switch (budget) {
@@ -408,7 +415,7 @@
 //     y3 += i5;
 //     i5++;
 // }
-// console.log(y3);
+// console.log(i6);
 
 // // checking right password:-
 // let password = "";
@@ -434,10 +441,12 @@
 // }
 // minus(10, 5);
 
+
 // // anonymous function:-
 // function(a, b) {
 //     console.log(a + b);
 // }
+
 
 // // function expression:-
 // const add = function (a, b) {
@@ -445,11 +454,13 @@
 // }
 // add(10, 5);
 
+
 // // arrow function:-
 // const greet = () => {
 //     console.log("Good Morning!");
 // }
 // greet();
+
 
 // // callback function:-
 // function hello(name) {
@@ -460,6 +471,7 @@
 // }
 // processUser(hello);
 
+
 // // recursive function:-
 // function countdown(n) {
 //     if (n === 0) {
@@ -469,6 +481,7 @@
 //     countdown(n - 1);
 // }
 // countdown(5);
+
 
 // // higher order function:-
 // function hi() {
@@ -566,7 +579,7 @@
 
 // // find():-
 // let nums7 = [10, 20, 30, 40];
-// let result4 = nums7.find(num => num > 10);
+// let result4 = nums7find(num => num > 10);
 // console.log(result4);
 
 // // includes():-
@@ -785,9 +798,10 @@
 
 
 // // 12. date and time:-
-// // Create Current Date and Time:-
+// // create current date and time:-
 // let d = new Date();
 // console.log(d);
+
 
 // // get date information:-
 // let gd = new Date();
@@ -798,12 +812,14 @@
 // console.log(gd.getMinutes());
 // console.log(gd.getSeconds());
 
+
 // // set date information:-
 // let sd = new Date();
 // sd.setFullYear(2027);
 // sd.setMonth(11);
 // sd.setDate(25);
 // console.log(sd);
+
 
 // // create custom date:-
 // let cd = new Date("2026-12-25");
@@ -818,6 +834,7 @@
 // console.log(first);
 // console.log(second);
 // console.log(third);
+
 
 // // object destructuring:-
 // const student = { name: "John", age: 20 };
@@ -935,89 +952,146 @@
 
 
 
-// // 18. async/await:-
-//       async function getUsers() {
-//             let response = await fetch("https://jsonplaceholder.typicode.com/users");
-
-//             let data = await response.json();
-//             console.log(data);
-//         }
-//         getUsers();
-
-
-
-// // 19. DOM:-
-// getElementById:-
-// // 1. getElementById:-
-// function changeText() {
-//     document.getElementById("h1").classList.toggle("activeh1");
-//     document.body.classList.toggle("activebg");
+// 18. async/await:-
+// syntax:-
+// function downloadFile() {
+//     return new Promise((resolve) => {
+//         setTimeout(() => {
+//             resolve("File Downloaded");
+//         }, 3000);
+//     });
 // }
-
-// // 2. getElementById:-
-// function onbulb(){
-//     document.getElementById("bulb").src = "bulbon.gif";
+// async function startDownload() {
+//     console.log("Downloading...");
+//     let message = await downloadFile();
+//     console.log(message);
+//     console.log("Download Complete");
 // }
-// function offbulb(){
-//     document.getElementById("bulb").src = "bulboff.gif";
-// }
+// startDownload();
 
-// // 3. getElementById:-
-// function toggle() {
-//     let hi = document.getElementById("hi");
-//     let btn = document.getElementById("btn");
-//     if (hi.style.color === "white") {
-//         hi.style.color = "rgb(5, 5, 56)";
-//         btn.innerText = "Show";
-//     } else {
-//         hi.style.color = "white";
-//         btn.innerText = "Hide";
+
+// // fetching api:-
+// async function getUsers() {
+//     let response = await fetch("https://jsonplaceholder.typicode.com/users");
+//     let data = await response.json();
+//     console.log(data);
+// }
+// getUsers();
+
+
+// // error handling:-
+// async function getData() {
+//     try {
+//         let response = await fetch("https://wrong-url.com");
+//         let data = await response.json();
+//         console.log(data);
+//     } catch (error) {
+//         console.log("Error:", error);
 //     }
 // }
+// getData();
+
+
+// // multiple await:-
+// function getUser() {
+//     return new Promise(resolve => {
+//         setTimeout(() => resolve("User: John"), 1000);
+//     });
+// }
+// function getPosts() {
+//     return new Promise(resolve => {
+//         setTimeout(() => resolve(["Post 1", "Post 2"]), 2000);
+//     });
+// }
+// function getComments() {
+//     return new Promise(resolve => {
+//         setTimeout(() => resolve(["Comment A", "Comment B"]), 1500);
+//     });
+// }
+// async function work() {
+//     let user = await getUser();
+//     let posts = await getPosts();
+//     let comments = await getComments();
+//     console.log(user);
+//     console.log(posts);
+//     console.log(comments);
+// }
+// work();
 
 
 
-// 20. querySelector:-
-// // 1. querySelector:-
+// // * Events:-
+// // click event:-
+// function showMessage() {
+//     alert("Button Clicked!");
+// }
+
+
+// // double click event:-
+// function showText() {
+//     alert("Button Double Clicked!");
+// }
+
+
+// // mouse over event:-
+// function changeText() {
+//     alert("Mouse is over the text.");
+// }
+
+
+// // key press event:-
+// function typing() {
+//     console.log("Key Pressed");
+// }
+
+
+
+// // * DOM:-
+// // 19. getElementById():-
+// function changeText() {
+//     document.getElementById("heading").innerHTML = "Welcome Students";
+// }
+
+
+
+// // 20. querySelector():-
 // console.log(document.querySelector("#title"));
 
-// // 2. querySelector:-
-// console.log(document.querySelector(".text"));
 
-// // 3. querySelector:-
-// console.log(document.querySelector("h2"));
+// // querySelectorAll():-
+// let para = document.querySelectorAll("p");
+// console.log(para);
 
 
 
 // // 21. classList:-
 // // add class:-
-// function textChange() {
-//     document.getElementById("text").classList.add("red");
+// function addColor() {
+//     document.getElementById("addColor").classList.add("addColor");
 // }
 
 
 // // remove class:-
-//  function text1Change() {
-//     document.getElementById("text1").classList.remove("blue");
+// function removeColor() {
+//     document.getElementById("removeColor").classList.remove("removeColor");
+//     document.getElementById("removeColor").style.color = "white";
 // }
 
 
 
-// // 22. create and delete elements:_
-// // create element:-
-// let newBtn = document.createElement("button");
-// newBtn.innerText = "Start";
+// // 22. create/remove elements:-
+// // createElement():-
 // let newText = document.createElement("p");
-// newText.innerText = "Hello! Ready to learn JavaScript?";
+// newText.innerText = "I am a new paragraph!";
 // let box = document.getElementById("container");
 // box.appendChild(newText);
-// box.appendChild(newBtn);
+// newText.style.color = "white";
 
 
-// // remove element:-
-// function removeMe() {
-//     let heading = document.getElementById("removeElement");
-//     heading.remove();
+// // remove():-
+// function remove() {
+//     let remove = document.getElementById("removeElement");
+//     remove.remove();
 // }
 
 
@@ -1088,7 +1162,7 @@
 //     console.log("Inner Width: " + window.innerWidth);
 //     console.log("Inner Height: " + window.innerHeight);
 
-//     // Scroll Position:-
+//     // scroll position:-
 //     console.log("Scroll X: " + window.scrollX);
 //     console.log("Scroll Y: " + window.scrollY);
 // }
