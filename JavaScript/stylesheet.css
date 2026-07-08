@@ -1,25 +1,15 @@
-  /* 19. DOM:- */
-  /* 1. getElementById:- */
-  /* .activeh1 {
-            color: white;
-            background-color: black;
-            width: fit-content;
-        }
+/* 21. classList:- */
+/* add class:- */
+/* .addColor0 {
+    color: white;
+}
 
-        .activebg {
-            background-color: red;
-        } */
+.addColor {
+    color: red;
+} */
 
 
-
-  /* 21. classList:- */
-  /* add class:- */
-  /* .red {
-            color: rgb(219, 13, 13);
-        } */
-
-
-  /* remove class:- */
-  /* .blue {
-            color: blue;
-        } */
+/* remove class:- */
+/* .removeColor {
+    color: rgb(205, 244, 11);
+} */
