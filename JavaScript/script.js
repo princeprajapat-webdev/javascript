@@ -1176,3 +1176,84 @@
 //         behavior: 'smooth'
 //     });
 // }
+
+
+
+// // 25. JSON:-
+// function showJsonSyntax() {
+//     const jsonSyntaxData = {
+//         "name": "Prince",
+//         "age": 21,
+//         "city": "Jaipur"
+//     };
+//     console.log("JSON keys must be enclosed in double quotes:");
+//     console.log(jsonSyntaxData);
+// }
+
+
+// // stringify():-
+// function convertToString() {
+//     const userObj = { name: "Prince", age: 21 };
+//     const jsonString = JSON.stringify(userObj);
+//     console.log("Converted JavaScript Object to JSON String:-");
+//     console.log(jsonString);
+//     console.log(typeof jsonString);
+// }
+
+
+// // parse():-
+// function convertToObj() {
+//     const stringData = '{"name":"Prince","age":21,"city":"Jaipur"}';
+//     const parsedObj = JSON.parse(stringData);
+//     console.log("Converted JSON String back to JavaScript Object:-");
+//     console.log(parsedObj);
+//     console.log("Accessed Name property: " + parsedObj.name);
+// }
+
+
+
+// // 26. Local Storage:-
+// // setItem():-
+// function saveData() {
+//     localStorage.setItem("studentName", "Prince");
+//     localStorage.setItem("studentAge", "21");
+//     localStorage.setItem("course", "JavaScript");
+//     console.log("Data successfully saved inside local storage!");
+// }
+
+
+// // getItem():-
+// function readData() {
+//     let nameValue = localStorage.getItem("studentName");
+//     console.log("Retrieved studentName from Local Storage: " + nameValue);
+// }
+
+
+// // removeItem():-
+// function deleteData() {
+//     localStorage.removeItem("studentAge");
+//     console.log("studentAge key removed successfully!");
+//     console.log("Checking age item again: " + localStorage.getItem("studentAge")); // Returns null
+// }
+
+
+// // clear():-
+// function clearAllData() {
+//     localStorage.clear();
+//     console.log("Entire local storage data cleared for this website!");
+//     console.log("Current active elements count: " + localStorage.length);
+// }
+
+
+// // key():-
+// function getKeyName() {
+//     let findKey = localStorage.key(0);
+//     console.log("The name of the key stored at index position 0 is: " + findKey);
+// }
+
+
+// // length:-
+// function checkLength() {
+//     let totalCount = localStorage.length;
+//     console.log("Total count of items current active in Local Storage: " + totalCount);
+// }
